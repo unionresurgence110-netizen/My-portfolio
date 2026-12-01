@@ -939,6 +939,160 @@ h1{
   }
 
 }
+
+
+/* =========================================================
+   PORTFOLIO 2.0 — PROJECT EXPLORER & SKILL CHIP SYSTEM
+========================================================= */
+.project-card-hint{display:inline-block;color:#9beaff;font:700 9px Orbitron,sans-serif;letter-spacing:1px;margin:2px 0 5px}
+.skills-front{padding:15px 14px 18px}
+.skills-front h3{margin-bottom:5px}
+.skills-intro{font-size:10px!important;color:#aaa8c8!important;margin-bottom:13px!important;line-height:1.55!important}
+.skill-group{margin:0 0 13px;padding:0 0 11px;border-bottom:1px solid #ffffff12}
+.skill-heading{display:flex;align-items:center;gap:7px;color:#e8e4ff;font:700 9px Orbitron,sans-serif;letter-spacing:.6px;margin-bottom:8px}
+.skill-icon{width:21px;height:21px;display:inline-flex;align-items:center;justify-content:center;border-radius:7px;background:#ffffff10;border:1px solid #ffffff20;color:var(--c);font:700 10px Poppins,sans-serif}
+.skill-chips{display:flex;flex-wrap:wrap;gap:5px}
+.skill-chips span{font-size:9px;line-height:1.2;color:#dedaf4;padding:5px 7px;border:1px solid #ffffff20;background:#ffffff09;border-radius:7px}
+.skills-footer{margin-top:10px!important;color:#bba9ff!important;font-size:10px!important}
+
+.project-gallery{z-index:400;overflow:hidden}
+.project-gallery-box{width:min(1080px,94vw);max-height:88vh;padding:6px 8px 18px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#745a9c #ffffff0b}
+.project-gallery-box::-webkit-scrollbar,.project-details-panel::-webkit-scrollbar{width:7px}
+.project-gallery-box::-webkit-scrollbar-thumb,.project-details-panel::-webkit-scrollbar-thumb{background:#725c9b;border-radius:20px}
+.gallery-kicker{font:700 9px Orbitron,sans-serif;letter-spacing:3px;color:#9c8bca;margin-bottom:10px}
+.project-gallery-title{font-size:clamp(20px,3vw,28px);letter-spacing:1.5px;background:linear-gradient(90deg,#75e8ff,#c29aff,#ff83c7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.project-gallery-subtitle{font-size:12px;margin-bottom:24px}
+.six-project-images{gap:15px;align-items:stretch}
+.gallery-project-image{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;height:225px;padding:12px;text-align:left;color:#fff;font-family:Poppins,sans-serif;overflow:hidden;border:1px solid #ffffff20;border-radius:17px;background:#171326;box-shadow:0 12px 32px #0004;cursor:pointer}
+.gallery-project-image::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 25%,var(--project-glow),transparent 52%);opacity:.85;pointer-events:none}
+.gallery-project-image::after{content:"";position:absolute;inset:0;border-radius:inherit;border:1px solid #ffffff0a;pointer-events:none}
+.gallery-project-image:hover{transform:translateY(-5px);border-color:var(--project-accent);background:#1d1930}
+.gallery-project-image:focus-visible,.detail-nav-button:focus-visible,.detail-close:focus-visible,.detail-action-button:focus-visible,.detail-screenshot:focus-visible{outline:2px solid #8feaff;outline-offset:3px}
+.theme-college{--project-accent:#76e4ff;--project-glow:#236a9b66;background:linear-gradient(145deg,#102c3d,#15152b 70%)}
+.theme-amethyst{--project-accent:#d0a0ff;--project-glow:#7e43c866;background:linear-gradient(145deg,#291b46,#151326 72%)}
+.theme-stationery{--project-accent:#ffb5d2;--project-glow:#b94b7a66;background:linear-gradient(145deg,#3b1e38,#171326 72%)}
+.theme-gas{--project-accent:#78efc4;--project-glow:#168b8766;background:linear-gradient(145deg,#123b3a,#121a2c 72%)}
+.theme-furniture{--project-accent:#f3c17f;--project-glow:#a75b2f66;background:linear-gradient(145deg,#40291f,#171326 72%)}
+.project-card-top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.project-status{font:700 8px Orbitron,sans-serif;letter-spacing:1px;padding:6px 8px;border-radius:20px;border:1px solid #ffffff20;background:#ffffff0b;white-space:nowrap}
+.sale-status{color:#ffd166;border-color:#ffd16655;background:#ffd16612}
+.live-status{color:#76edb0;border-color:#76edb055;background:#76edb012}
+.soon-status{color:#bba7ff;border-color:#bba7ff55;background:#bba7ff12}
+.project-index{font:600 8px Orbitron,sans-serif;color:#ffffff66;letter-spacing:1px}
+.project-art{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;flex:1;min-height:95px}
+.project-art img{width:76px;height:76px;object-fit:contain;filter:drop-shadow(0 7px 18px #0008);transition:transform .35s ease}
+.gallery-project-image:hover .project-art img{transform:translateY(-4px) scale(1.08)}
+.project-card-name{position:relative;z-index:1;font:700 14px Orbitron,sans-serif;line-height:1.35;color:#fff}
+.project-card-type{position:relative;z-index:1;margin-top:5px;font-size:8px;letter-spacing:1.6px;color:#b7b1cb}
+.coming-soon-card{cursor:default;opacity:.8;--project-accent:#aa91e8;--project-glow:#7555aa55;background:linear-gradient(145deg,#211a35,#11101c)}
+.coming-soon-card:hover{transform:none;border-color:#ffffff20;background:linear-gradient(145deg,#211a35,#11101c)}
+.coming-art{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;flex:1;min-height:95px}
+.coming-art span{width:58px;height:58px;display:grid;place-items:center;border:1px dashed #bca9ed77;border-radius:18px;color:#c9b6ff;font-size:34px;font-weight:300;background:#ffffff08}
+.gallery-close,.focused-close,.detail-close{display:grid;place-items:center;border:1px solid #ffffff2c;background:linear-gradient(145deg,#302448,#151222);color:#fff;box-shadow:0 8px 25px #0007;transition:transform .2s,border-color .2s,background .2s}
+.gallery-close:hover,.focused-close:hover,.detail-close:hover{transform:rotate(5deg) scale(1.06);border-color:#9eeaff;background:#34294e}
+
+.project-details-overlay{position:fixed;inset:0;z-index:510;display:none;align-items:center;justify-content:center;padding:28px 18px;background:#05040cf5;backdrop-filter:blur(18px)}
+.project-details-overlay.show{display:flex;animation:detailFadeIn .3s ease}
+@keyframes detailFadeIn{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+.project-details-panel{position:relative;width:min(930px,96vw);max-height:90vh;overflow-y:auto;text-align:left;border:1px solid #ffffff25;border-radius:23px;background:linear-gradient(145deg,#201a32,#0b0a14 70%);box-shadow:0 25px 90px #000b,inset 0 0 0 1px #ffffff08;scrollbar-width:thin;scrollbar-color:#725c9b #ffffff0b}
+.detail-close{position:sticky;float:right;top:12px;margin:12px 12px -48px 0;width:36px;height:36px;border-radius:50%;font-size:15px;z-index:4;cursor:pointer}
+.detail-hero{position:relative;display:flex;align-items:center;gap:20px;min-height:165px;padding:30px 65px 27px 30px;overflow:hidden;border-bottom:1px solid #ffffff16;background:radial-gradient(circle at 80% 10%,var(--detail-glow,#3b3b8755),transparent 50%),linear-gradient(110deg,#201d39,#11101e)}
+.detail-hero::after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff0c;border-radius:50%;right:-70px;top:-110px;box-shadow:0 0 0 25px #ffffff04,0 0 0 50px #ffffff03;pointer-events:none}
+.detail-hero-mark{position:relative;z-index:1;flex:0 0 92px;width:92px;height:92px;display:grid;place-items:center;border-radius:23px;border:1px solid #ffffff25;background:#ffffff0b;box-shadow:0 12px 28px #0005}
+.detail-hero-mark img{width:70px;height:70px;object-fit:contain}
+.detail-hero-copy{position:relative;z-index:1;min-width:0}
+.detail-eyebrow{font:700 9px Orbitron,sans-serif;letter-spacing:2px;color:#a89acb;margin-bottom:9px}
+.detail-hero h2{margin:0;color:#fff;font:800 clamp(19px,3.2vw,29px) Orbitron,sans-serif;line-height:1.25}
+.detail-hero-copy p{margin:8px 0 0;color:#b9b3cc;font-size:11px;letter-spacing:1.4px}
+.detail-status{position:absolute;z-index:1;right:25px;bottom:22px;font:700 8px Orbitron,sans-serif;letter-spacing:1px;color:#78edb0}
+.detail-status.for-sale{color:#ffd166}
+.detail-body{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:28px;padding:27px 30px 20px}
+.detail-section-label{font:700 9px Orbitron,sans-serif;letter-spacing:2px;color:#9d8acb;margin:0 0 10px}
+.detail-description{font-size:13px;line-height:1.8;color:#e2dff0;margin:0 0 23px;max-width:650px}
+.detail-feature-list{list-style:none;padding:0;margin:0 0 23px;display:grid;grid-template-columns:1fr 1fr;gap:9px 15px}
+.detail-feature-list li{position:relative;padding-left:18px;font-size:11px;line-height:1.55;color:#d0cbdf}
+.detail-feature-list li::before{content:"✦";position:absolute;left:0;top:0;color:var(--detail-accent,#8feaff);font-size:10px}
+.detail-tech-list{display:flex;flex-wrap:wrap;gap:7px}
+.detail-tech-chip{font-size:10px;color:#e1dcf3;border:1px solid #ffffff20;background:#ffffff0a;border-radius:8px;padding:7px 9px}
+.detail-side-note{align-self:start;padding:17px;border:1px solid #ffffff16;border-radius:15px;background:linear-gradient(145deg,#ffffff0b,#ffffff04)}
+.detail-side-icon{width:32px;height:32px;display:grid;place-items:center;margin-bottom:12px;border-radius:10px;color:var(--detail-accent,#8feaff);background:#ffffff0c;font-size:19px}
+.detail-side-note strong{font:700 9px Orbitron,sans-serif;letter-spacing:1px;color:#e6e0f7}
+.detail-side-note p{font-size:10px;line-height:1.7;color:#aaa4bf;margin:9px 0 0}
+.detail-screenshots{padding:5px 30px 25px}
+.detail-screenshots[hidden]{display:none!important}
+.detail-screenshots-heading{display:flex;justify-content:space-between;align-items:end;margin-bottom:13px}
+.detail-screenshots-heading h3{font:700 16px Orbitron,sans-serif;color:#fff;margin:0}
+.detail-image-count{font-size:10px;color:#9e96b7}
+.detail-screenshot-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.detail-screenshot{position:relative;display:block;padding:5px;border:1px solid #ffffff20;border-radius:11px;background:#ffffff09;cursor:pointer;overflow:hidden;transition:transform .2s,border-color .2s}
+.detail-screenshot:hover{transform:translateY(-3px);border-color:var(--detail-accent,#8feaff)}
+.detail-screenshot img{display:block;width:100%;height:105px;object-fit:cover;border-radius:7px}
+.detail-screenshot span{display:block;padding:7px 3px 3px;text-align:left;font-size:9px;color:#c6bfd8}
+.detail-actions{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 30px 20px;border-top:1px solid #ffffff14}
+.detail-project-navigation,.detail-primary-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.detail-nav-button,.detail-action-button{border:1px solid #ffffff24;border-radius:9px;padding:10px 13px;background:#ffffff0a;color:#e9e4f5;font:700 9px Orbitron,sans-serif;letter-spacing:.7px;cursor:pointer;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+.detail-nav-button:hover,.detail-action-button:hover{transform:translateY(-2px);border-color:#a9a0d6;background:#ffffff13}
+.detail-nav-button:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.detail-action-button.primary{color:#07131a;background:linear-gradient(100deg,#78e8ff,#b59cff);border:0}
+.detail-action-button.sale{color:#241708;background:linear-gradient(100deg,#ffd166,#ffad70);border:0}
+.detail-bottom-note{text-align:center;padding:0 15px 15px;color:#6f6981;font:600 8px Orbitron,sans-serif;letter-spacing:1.3px}
+.focused-project-image{z-index:520;flex-direction:column;gap:12px}
+.focused-close{position:absolute;top:20px;right:22px;width:40px;height:40px;border-radius:50%;font-size:16px;cursor:pointer}
+.focused-image-box{width:min(1100px,94vw);height:min(78vh,800px)}
+.focused-image-box img{cursor:zoom-in}
+.viewer-hint{font:600 8px Orbitron,sans-serif;letter-spacing:1.6px;color:#8c84a7}
+
+@media(max-width:700px){
+  .project-gallery{padding:62px 10px 15px;align-items:flex-start}
+  .project-gallery-box{width:100%;max-height:calc(100vh - 72px);padding:7px 5px 20px}
+  .gallery-kicker{font-size:8px;letter-spacing:2px}
+  .project-gallery-title{font-size:18px}
+  .project-gallery-subtitle{font-size:10px;margin-bottom:16px}
+  .six-project-images{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .gallery-project-image{height:174px;padding:9px;border-radius:13px}
+  .project-status{font-size:7px;padding:5px 6px;letter-spacing:.6px}
+  .project-index{font-size:7px}
+  .project-art,.coming-art{min-height:76px}
+  .project-art img{width:61px;height:61px}
+  .project-card-name{font-size:11px}
+  .project-card-type{font-size:7px;letter-spacing:1px}
+  .project-details-overlay{padding:10px 8px}
+  .project-details-panel{width:100%;max-height:94vh;border-radius:17px}
+  .detail-close{width:32px;height:32px;margin:9px 9px -41px 0}
+  .detail-hero{min-height:132px;gap:12px;padding:22px 45px 20px 16px}
+  .detail-hero-mark{flex-basis:64px;width:64px;height:64px;border-radius:16px}
+  .detail-hero-mark img{width:50px;height:50px}
+  .detail-eyebrow{font-size:7px;letter-spacing:1.3px}
+  .detail-hero h2{font-size:16px;overflow-wrap:anywhere}
+  .detail-hero-copy p{font-size:8px;letter-spacing:.8px}
+  .detail-status{right:14px;bottom:12px;font-size:7px}
+  .detail-body{grid-template-columns:1fr;gap:16px;padding:19px 16px 12px}
+  .detail-description{font-size:11px;margin-bottom:17px}
+  .detail-feature-list{grid-template-columns:1fr;gap:7px;margin-bottom:18px}
+  .detail-feature-list li{font-size:10px}
+  .detail-tech-chip{font-size:9px;padding:6px 8px}
+  .detail-side-note{display:none}
+  .detail-screenshots{padding:5px 16px 18px}
+  .detail-screenshots-heading h3{font-size:13px}
+  .detail-screenshot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .detail-screenshot img{height:92px}
+  .detail-actions{align-items:stretch;flex-direction:column;padding:14px 16px 16px}
+  .detail-project-navigation,.detail-primary-actions{width:100%}
+  .detail-nav-button{flex:1;padding:10px 8px;font-size:8px}
+  .detail-action-button{flex:1;text-align:center;padding:11px 8px;font-size:8px}
+  .detail-bottom-note{font-size:7px;padding-bottom:12px}
+  .focused-project-image{padding:60px 8px 22px}
+  .focused-image-box{width:98vw;height:75vh}
+  .focused-close{top:12px;right:12px;width:35px;height:35px}
+  .skills-front{padding:13px 12px 16px}
+  .skill-heading{font-size:8px}
+  .skill-chips span{font-size:8px;padding:4px 6px}
+}
+@media(min-width:701px) and (max-width:900px){
+  .gallery-project-image{height:200px}
+  .detail-body{grid-template-columns:minmax(0,1fr) 185px;gap:18px}
+}
+
 </style>
 </head>
 <body>
@@ -1143,34 +1297,19 @@ h1{
           </h3>
 
           <p>
-            Explore selected projects built through
-            creativity, experimentation and development.
+            A collection of websites, creative builds and
+            interactive experiences made through learning,
+            experimentation and hands-on development.
           </p>
 
           <p>
-            <strong>Available for Purchase</strong><br>
-            Selected ready-made projects are available
-            under the Starter and Advanced packages.
+            <strong>5 PROJECTS • more coming soon</strong><br>
+            Explore each project for its overview, highlights,
+            technologies and available live preview.
           </p>
 
           <p>
-            <strong>College Website</strong><br>
-            A ready-made college website available for
-            purchase with essential customization options.<br>
-           <b>• features:-</b><br>
-            -premium and responsive UI<br>
-            -gallery with video and founder slots<br>
-            -facility section with courses<br>
-            -dark/light mode change<br>
-            
-          </p>
-
-          <p>
-            <span
-              class="card-link"
-              onclick="event.stopPropagation(); openPackageCard();">
-              FOR MORE INFO → SEE PACKAGES
-            </span>
+            <span class="project-card-hint">SELECT A PROJECT IN THE GALLERY BELOW ↘</span>
           </p>
 
           <div class="project-grid">
@@ -1352,38 +1491,37 @@ h1{
 
         </div>
 
-        <div class="face front">
+        <div class="face front skills-front">
 
-          <h3>
-            Skills
-          </h3>
+          <h3>Skills & Toolkit</h3>
+          <p class="skills-intro">Tools and capabilities I use to turn ideas into working projects.</p>
 
-          <p>
-            <strong>DEVELOPMENT</strong><br>
-            HTML • CSS • JavaScript • Skript
-          </p>
+          <div class="skill-group">
+            <div class="skill-heading"><span class="skill-icon code-icon">&lt;/&gt;</span> DEVELOPMENT</div>
+            <div class="skill-chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Skript</span></div>
+          </div>
 
-          <p>
-            <strong>WEB</strong><br>
-            Responsive UI • Animation • Interactive
-            layouts • Modern interfaces
-          </p>
+          <div class="skill-group">
+            <div class="skill-heading"><span class="skill-icon web-icon">✦</span> WEB & UI</div>
+            <div class="skill-chips"><span>Responsive Design</span><span>Interactive UI</span><span>Animations</span><span>Frontend</span></div>
+          </div>
 
-          <p>
-            <strong>MINECRAFT</strong><br>
-            Plugin development • Server systems •
-            Custom mechanics • Automation
-          </p>
+          <div class="skill-group">
+            <div class="skill-heading"><span class="skill-icon server-icon">⌘</span> BACKEND & DATA</div>
+            <div class="skill-chips"><span>Node.js</span><span>REST APIs</span><span>PostgreSQL</span><span>Neon</span></div>
+          </div>
 
-          <p>
-            <strong>CREATIVE</strong><br>
-            UI concepts • Visual design • Anime-inspired
-            digital experiences
-          </p>
+          <div class="skill-group">
+            <div class="skill-heading"><span class="skill-icon tools-icon">⚙</span> TOOLS & DEPLOYMENT</div>
+            <div class="skill-chips"><span>Git</span><span>GitHub</span><span>GitHub Pages</span><span>Render</span></div>
+          </div>
 
-          <p>
-            <em>Always learning. Always building.</em>
-          </p>
+          <div class="skill-group">
+            <div class="skill-heading"><span class="skill-icon game-icon">◇</span> MINECRAFT & CREATIVE</div>
+            <div class="skill-chips"><span>Plugin Development</span><span>Server Systems</span><span>Custom Mechanics</span><span>Visual Design</span></div>
+          </div>
+
+          <p class="skills-footer"><em>Always learning. Always building.</em></p>
 
         </div>
 
@@ -1457,99 +1595,123 @@ h1{
 
 </section>
 <!-- =========================================================
-     SIX PROJECT IMAGE GALLERY
+     PROJECT EXPLORER
 ========================================================= -->
-
-<section
-  class="project-gallery"
-  id="projectGallery">
-
-  <button
-    class="gallery-close"
-    id="projectGalleryClose">
-    ✕
-  </button>
+<section class="project-gallery" id="projectGallery" aria-hidden="true">
+  <button class="gallery-close" id="projectGalleryClose" type="button" aria-label="Close project gallery">✕</button>
 
   <div class="project-gallery-box">
+    <div class="gallery-kicker">LILAKANT.STUDIO / SELECTED WORK</div>
+    <h2 class="project-gallery-title">PROJECT ARCHIVE</h2>
+    <p class="project-gallery-subtitle">Choose a project to explore its details</p>
 
-    <h2 class="project-gallery-title">
-      PROJECT GALLERY
-    </h2>
+    <div class="six-project-images" id="projectGrid">
+      <button class="gallery-project-image theme-college" type="button" data-project-id="college">
+        <span class="project-card-top"><span class="project-status sale-status">FOR SALE</span><span class="project-index">01 / 05</span></span>
+        <span class="project-art"><img src="assets/project-logos/college.svg" alt="" loading="lazy"></span>
+        <span class="project-card-name">College Website</span>
+        <span class="project-card-type">INSTITUTIONAL WEBSITE</span>
+      </button>
 
-    <p class="project-gallery-subtitle">
-      Choose a project to view it
-    </p>
+      <button class="gallery-project-image theme-amethyst" type="button" data-project-id="amethyst">
+        <span class="project-card-top"><span class="project-status live-status">LIVE PROJECT</span><span class="project-index">02 / 05</span></span>
+        <span class="project-art"><img src="assets/project-logos/amethyst-paws.svg" alt="" loading="lazy"></span>
+        <span class="project-card-name">Amethyst Paws</span>
+        <span class="project-card-type">BROWSER GAME</span>
+      </button>
 
-    <div class="six-project-images">
+      <button class="gallery-project-image theme-stationery" type="button" data-project-id="stationery">
+        <span class="project-card-top"><span class="project-status live-status">LIVE PROJECT</span><span class="project-index">03 / 05</span></span>
+        <span class="project-art"><img src="assets/project-logos/stationery.svg" alt="" loading="lazy"></span>
+        <span class="project-card-name">Stationery Shop</span>
+        <span class="project-card-type">ONLINE STORE</span>
+      </button>
 
-      <div class="gallery-project-image">
-        <img
-          src="assets/product1.png"
-          alt="Project 1">
+      <button class="gallery-project-image theme-gas" type="button" data-project-id="gas">
+        <span class="project-card-top"><span class="project-status live-status">LIVE PROJECT</span><span class="project-index">04 / 05</span></span>
+        <span class="project-art"><img src="assets/project-logos/gas-info.svg" alt="" loading="lazy"></span>
+        <span class="project-card-name">GAS-INFO</span>
+        <span class="project-card-type">WEB PLATFORM</span>
+      </button>
+
+      <button class="gallery-project-image theme-furniture" type="button" data-project-id="furniture">
+        <span class="project-card-top"><span class="project-status live-status">LIVE PROJECT</span><span class="project-index">05 / 05</span></span>
+        <span class="project-art"><img src="assets/project-logos/furniture.svg" alt="" loading="lazy"></span>
+        <span class="project-card-name">Furniture Showcase</span>
+        <span class="project-card-type">BUSINESS WEBSITE</span>
+      </button>
+
+      <div class="gallery-project-image coming-soon-card" aria-label="Future project slot">
+        <span class="project-card-top"><span class="project-status soon-status">NEXT DROP</span><span class="project-index">06 / 06</span></span>
+        <span class="coming-art"><span>＋</span></span>
+        <span class="project-card-name">Coming Soon</span>
+        <span class="project-card-type">A NEW BUILD IS ON THE WAY</span>
       </div>
-
-      <div class="gallery-project-image">
-        <img
-          src="assets/project2.png"
-          alt="Project 2">
-      </div>
-
-      <div class="gallery-project-image">
-        <img
-          src="assets/project3.png"
-          alt="Project 3">
-      </div>
-
-      <div class="gallery-project-image">
-        <img
-          src="assets/project4.png"
-          alt="Project 4">
-      </div>
-
-      <div class="gallery-project-image">
-        <img
-          src="assets/project5.png"
-          alt="Project 5">
-      </div>
-
-      <div class="gallery-project-image">
-        <img
-          src="assets/project6.gif"
-          alt="Project 6">
-      </div>
-
     </div>
-
   </div>
 
+  <!-- CUSTOM PROJECT DETAILS -->
+  <section class="project-details-overlay" id="projectDetailsOverlay" aria-hidden="true">
+    <div class="project-details-panel" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+      <button class="detail-close" id="projectDetailsClose" type="button" aria-label="Back to project gallery">✕</button>
+      <div class="detail-hero" id="detailHero">
+        <div class="detail-hero-mark"><img id="detailLogo" src="" alt=""></div>
+        <div class="detail-hero-copy">
+          <div class="detail-eyebrow" id="detailEyebrow">PROJECT / 01</div>
+          <h2 id="detailTitle">Project title</h2>
+          <p id="detailType">Project category</p>
+        </div>
+        <span class="detail-status" id="detailStatus">LIVE PROJECT</span>
+      </div>
 
-  <!-- =======================================================
-       FOCUSED SINGLE IMAGE
-  ======================================================== -->
+      <div class="detail-body">
+        <div class="detail-main-copy">
+          <div class="detail-section-label">OVERVIEW</div>
+          <p class="detail-description" id="detailDescription"></p>
 
-  <div
-    class="focused-project-image"
-    id="focusedProjectImage">
+          <div class="detail-section-label">PROJECT HIGHLIGHTS</div>
+          <ul class="detail-feature-list" id="detailFeatures"></ul>
 
-    <button
-      class="focused-close"
-      id="focusedClose">
-      ✕
-    </button>
+          <div class="detail-section-label">TECHNOLOGIES & TOOLS</div>
+          <div class="detail-tech-list" id="detailTechnologies"></div>
+        </div>
 
-    <div class="focused-image-box">
+        <aside class="detail-side-note" id="detailSideNote">
+          <div class="detail-side-icon">✧</div>
+          <strong>BUILT WITH PURPOSE</strong>
+          <p>Every project is a chance to learn, experiment and make something useful.</p>
+        </aside>
+      </div>
 
-      <img
-        id="focusedImage"
-        src=""
-        alt="Focused project">
+      <div class="detail-screenshots" id="detailScreenshots" hidden>
+        <div class="detail-screenshots-heading">
+          <div>
+            <div class="detail-section-label">VISUAL PREVIEW</div>
+            <h3>Project Screenshots</h3>
+          </div>
+          <span class="detail-image-count" id="detailImageCount"></span>
+        </div>
+        <div class="detail-screenshot-grid" id="detailScreenshotGrid"></div>
+      </div>
 
+      <div class="detail-actions">
+        <div class="detail-project-navigation">
+          <button class="detail-nav-button" id="detailPrevious" type="button">← PREVIOUS</button>
+          <button class="detail-nav-button" id="detailNext" type="button">NEXT →</button>
+        </div>
+        <div class="detail-primary-actions" id="detailPrimaryActions"></div>
+      </div>
+      <div class="detail-bottom-note">ESC TO CLOSE • SCREENSHOTS OPEN IN CUSTOM VIEWER</div>
     </div>
+  </section>
 
+  <!-- CUSTOM IMAGE VIEWER -->
+  <div class="focused-project-image" id="focusedProjectImage" aria-hidden="true">
+    <button class="focused-close" id="focusedClose" type="button" aria-label="Close screenshot">✕</button>
+    <div class="focused-image-box"><img id="focusedImage" src="" alt="Project screenshot"></div>
+    <div class="viewer-hint">TAP / CLICK IMAGE TO ZOOM</div>
   </div>
-
 </section>
-
 
 <script>
 
@@ -1596,7 +1758,7 @@ const focusedImage =
 const galleryProjectImages =
   [
     ...document.querySelectorAll(
-      ".gallery-project-image"
+      ".gallery-project-image[data-project-id]"
     )
   ];
 
@@ -1944,350 +2106,312 @@ cards.forEach(card => {
 
 
 /* =========================================================
-   OPEN SIX IMAGE GALLERY
+   EXISTING CARD SHORTCUTS — preserved
 ========================================================= */
-
-function openProjectGallery(){
-
-  /*
-    Make sure focused image is hidden
-    whenever gallery opens.
-  */
-
-  focusedProjectImage.classList.remove(
-    "show"
-  );
-
-  focusedImage.src = "";
-
-  projectGallery.classList.add(
-    "show"
-  );
-
-}
-
-
-/* =========================================================
-   PROJECT PREVIEW IMAGE
-========================================================= */
-
 function openPackageCard(){
-
-  if(!overlay.classList.contains("show")){
-    openVault();
-  }
-
-  setTimeout(() => {
-    openCard(cards[3]);
-  }, overlay.classList.contains("show") ? 0 : 850);
-
+  if(!overlay.classList.contains("show")) openVault();
+  setTimeout(() => openCard(cards[3]), overlay.classList.contains("show") ? 0 : 850);
 }
 
 function openContactCard(){
-
-  if(!overlay.classList.contains("show")){
-    openVault();
-  }
-
-  setTimeout(() => {
-    openCard(cards[5]);
-  }, overlay.classList.contains("show") ? 0 : 850);
-
+  if(!overlay.classList.contains("show")) openVault();
+  setTimeout(() => openCard(cards[5]), overlay.classList.contains("show") ? 0 : 850);
 }
 
-function handleProjectPreviewOpen(e){
-
-  e.preventDefault();
-  e.stopPropagation();
-  e.stopImmediatePropagation();
-
+/* =========================================================
+   PROJECT PREVIEW — MAIN PREVIEW OPENS PROJECT GALLERY
+========================================================= */
+function handleProjectPreviewOpen(event){
+  event.preventDefault();
+  event.stopPropagation();
+  event.stopImmediatePropagation();
   openProjectGallery();
-
 }
 
-projectPreview.addEventListener(
-  "click",
-  handleProjectPreviewOpen
-);
+projectPreview.addEventListener("click", handleProjectPreviewOpen);
+projectPreview.addEventListener("touchstart", event => event.stopPropagation(), {passive:true});
+projectPreview.addEventListener("touchend", handleProjectPreviewOpen, {passive:false});
 
-/*
-  On phones, touchend bubbles to the parent .card.
-  Without stopping it here, the card can immediately
-  close itself before the gallery opens.
-*/
-projectPreview.addEventListener(
-  "touchstart",
-  e => {
-    e.stopPropagation();
+/* =========================================================
+   PROJECT DATA — add screenshot paths only when available
+========================================================= */
+const projectData = [
+  {
+    id: "college",
+    title: "College Website",
+    category: "Institutional Website",
+    status: "FOR SALE",
+    logo: "assets/project-logos/college.svg",
+    accent: "#76e4ff",
+    glow: "#236a9b66",
+    description: "A ready-made college website template designed to present an institution, its facilities, courses and campus life in one responsive experience. It is available for purchase with essential customization options.",
+    highlights: [
+      "Premium, responsive website layout",
+      "Gallery with video and founder slots",
+      "Facilities and courses sections",
+      "Dark and light theme switching"
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Responsive UI"],
+    screenshots: [
+      {src:"assets/product1.png", label:"College homepage"},
+      {src:"assets/project2.png", label:"Main landing section"},
+      {src:"assets/project3.png", label:"Mission and footer"},
+      {src:"assets/project4.png", label:"Faculty and founder section"},
+      {src:"assets/project5.png", label:"About and information section"},
+      {src:"assets/project6.gif", label:"Website preview animation"}
+    ],
+    liveUrl: "",
+    sale: true
   },
-  { passive:true }
-);
-
-projectPreview.addEventListener(
-  "touchend",
-  handleProjectPreviewOpen,
-  { passive:false }
-);
-
-
-/* =========================================================
-   SIX IMAGE CLICK
-========================================================= */
-
-galleryProjectImages.forEach(
-  item => {
-
-    item.addEventListener(
-      "click",
-      e => {
-
-        e.stopPropagation();
-
-        const image =
-          item.querySelector("img");
-
-        /*
-          Put selected image into
-          the focused viewer.
-        */
-
-        focusedImage.src =
-          image.src;
-
-        focusedImage.alt =
-          image.alt;
-
-        /*
-          Hide the six-image layout.
-        */
-
-        focusedProjectImage.classList.add(
-          "show"
-        );
-
-        focusedImage.classList.remove(
-          "zoomed"
-        );
-
-      }
-    );
-
+  {
+    id: "amethyst",
+    title: "Amethyst Paws",
+    category: "Browser Game",
+    status: "LIVE PROJECT",
+    logo: "assets/project-logos/amethyst-paws.svg",
+    accent: "#d0a0ff",
+    glow: "#7e43c866",
+    description: "A cozy, cat-themed browser game project created for the Amethyst Reverie community, with a playful visual identity and a focus on relaxed interactive experiences.",
+    highlights: [
+      "Cat-themed visual identity",
+      "Browser-based game experience",
+      "Cozy, playful presentation"
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "GitHub Pages"],
+    screenshots: [],
+    liveUrl: "https://unionresurgence110-netizen.github.io/Amethyst-Reverie/"
+  },
+  {
+    id: "stationery",
+    title: "Stationery Shop",
+    category: "Online Store",
+    status: "LIVE PROJECT",
+    logo: "assets/project-logos/stationery.svg",
+    accent: "#ffb5d2",
+    glow: "#b94b7a66",
+    description: "An online stationery storefront focused on clear product discovery, category browsing and a smooth shopping interface.",
+    highlights: [
+      "Product categories and browsing",
+      "Search-based product discovery",
+      "Customer-facing storefront experience",
+      "Owner-side store management tools"
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "PostgreSQL"],
+    screenshots: [],
+    liveUrl: "https://unionresurgence110-netizen.github.io/Stationary-shop/"
+  },
+  {
+    id: "gas",
+    title: "GAS-INFO",
+    category: "Web Platform",
+    status: "LIVE PROJECT",
+    logo: "assets/project-logos/gas-info.svg",
+    accent: "#78efc4",
+    glow: "#168b8766",
+    description: "A gas information platform built with a connected frontend and backend, published as a live web experience.",
+    highlights: [
+      "Gas-related information platform",
+      "Connected frontend and backend",
+      "Live deployment on a custom subdomain"
+    ],
+    technologies: ["Frontend", "Backend", "JavaScript", "Web Deployment"],
+    screenshots: [],
+    liveUrl: "https://gas-info.runs-at.dev/"
+  },
+  {
+    id: "furniture",
+    title: "Furniture Showcase",
+    category: "Business Website",
+    status: "LIVE PROJECT",
+    logo: "assets/project-logos/furniture.svg",
+    accent: "#f3c17f",
+    glow: "#a75b2f66",
+    description: "A business showcase website for Gangaram Furniture Udhyog, presenting custom furniture work, traditional craftsmanship and wood-mill services.",
+    highlights: [
+      "Furniture catalogue and project showcase",
+      "Custom furniture and hand-carved work",
+      "Wood-mill services and timber processing",
+      "Business information and contact details"
+    ],
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "PostgreSQL", "Render"],
+    screenshots: [],
+    liveUrl: "https://unionresurgence110-netizen.github.io/gangaram-furniture-udhyog/"
   }
-);
+];
 
+const projectDetailsOverlay = document.getElementById("projectDetailsOverlay");
+const projectDetailsClose = document.getElementById("projectDetailsClose");
+const detailTitle = document.getElementById("detailTitle");
+const detailEyebrow = document.getElementById("detailEyebrow");
+const detailType = document.getElementById("detailType");
+const detailLogo = document.getElementById("detailLogo");
+const detailStatus = document.getElementById("detailStatus");
+const detailHero = document.getElementById("detailHero");
+const detailDescription = document.getElementById("detailDescription");
+const detailFeatures = document.getElementById("detailFeatures");
+const detailTechnologies = document.getElementById("detailTechnologies");
+const detailScreenshots = document.getElementById("detailScreenshots");
+const detailScreenshotGrid = document.getElementById("detailScreenshotGrid");
+const detailImageCount = document.getElementById("detailImageCount");
+const detailPrimaryActions = document.getElementById("detailPrimaryActions");
+const detailPrevious = document.getElementById("detailPrevious");
+const detailNext = document.getElementById("detailNext");
+let activeProjectIndex = 0;
 
-/* =========================================================
-   FOCUSED IMAGE CLOSE
-========================================================= */
+function openProjectGallery(){
+  focusedProjectImage.classList.remove("show");
+  projectDetailsOverlay.classList.remove("show");
+  projectGallery.classList.add("show");
+  projectGallery.setAttribute("aria-hidden", "false");
+}
 
-focusedClose.addEventListener(
-  "click",
-  e => {
+function closeProjectDetails(){
+  projectDetailsOverlay.classList.remove("show");
+  projectDetailsOverlay.setAttribute("aria-hidden", "true");
+}
 
-    e.stopPropagation();
+function openProjectDetails(index){
+  if(index < 0 || index >= projectData.length) return;
+  activeProjectIndex = index;
+  const project = projectData[index];
+  detailTitle.textContent = project.title;
+  detailEyebrow.textContent = `PROJECT / ${String(index + 1).padStart(2, "0")}`;
+  detailType.textContent = project.category.toUpperCase();
+  detailLogo.src = project.logo;
+  detailLogo.alt = `${project.title} logo`;
+  detailStatus.textContent = project.status;
+  detailStatus.classList.toggle("for-sale", Boolean(project.sale));
+  detailDescription.textContent = project.description;
+  detailHero.style.setProperty("--detail-accent", project.accent);
+  detailHero.style.setProperty("--detail-glow", project.glow);
+  detailFeatures.innerHTML = project.highlights.map(item => `<li>${item}</li>`).join("");
+  detailTechnologies.innerHTML = project.technologies.map(item => `<span class="detail-tech-chip">${item}</span>`).join("");
 
-    /*
-      Only close the focused image.
-      The six-image gallery stays open.
-    */
-
-    focusedProjectImage.classList.remove(
-      "show"
-    );
-
-    focusedImage.classList.remove(
-      "zoomed"
-    );
-
+  // Hide the screenshot section completely until real screenshots exist.
+  detailScreenshotGrid.innerHTML = "";
+  if(project.screenshots && project.screenshots.length){
+    detailScreenshots.hidden = false;
+    detailImageCount.textContent = `${project.screenshots.length} IMAGES`;
+    project.screenshots.forEach((shot, shotIndex) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "detail-screenshot";
+      button.dataset.screenshotIndex = String(shotIndex);
+      button.innerHTML = `<img src="${shot.src}" alt="${shot.label}" loading="lazy"><span>${shot.label}</span>`;
+      detailScreenshotGrid.appendChild(button);
+    });
+  } else {
+    detailScreenshots.hidden = true;
   }
-);
 
-
-/* =========================================================
-   FOCUSED IMAGE ZOOM
-========================================================= */
-
-focusedImage.addEventListener(
-  "click",
-  e => {
-
-    e.stopPropagation();
-
-    focusedImage.classList.toggle(
-      "zoomed"
-    );
-
+  detailPrimaryActions.innerHTML = "";
+  if(project.sale){
+    const contact = document.createElement("a");
+    contact.className = "detail-action-button sale";
+    contact.href = "mailto:unionresurgence110@gmail.com?subject=College%20Website%20Purchase%20Enquiry";
+    contact.textContent = "CONTACT TO BUY ↗";
+    detailPrimaryActions.appendChild(contact);
+  } else if(project.liveUrl){
+    const live = document.createElement("a");
+    live.className = "detail-action-button primary";
+    live.href = project.liveUrl;
+    live.target = "_blank";
+    live.rel = "noopener noreferrer";
+    live.textContent = "VIEW LIVE PROJECT ↗";
+    detailPrimaryActions.appendChild(live);
   }
-);
 
+  detailPrevious.disabled = index === 0;
+  detailNext.disabled = index === projectData.length - 1;
+  projectDetailsOverlay.classList.add("show");
+  projectDetailsOverlay.setAttribute("aria-hidden", "false");
+}
 
-/* =========================================================
-   GALLERY CLOSE
-========================================================= */
+function showFocusedScreenshot(src, alt){
+  focusedImage.src = src;
+  focusedImage.alt = alt || "Project screenshot";
+  focusedImage.classList.remove("zoomed");
+  focusedProjectImage.classList.add("show");
+  focusedProjectImage.setAttribute("aria-hidden", "false");
+}
 
-projectGalleryClose.addEventListener(
-  "click",
-  e => {
+// The five project tiles open their own detail view. The sixth slot is intentionally non-clickable.
+galleryProjectImages.forEach(item => {
+  item.addEventListener("click", event => {
+    event.stopPropagation();
+    const projectIndex = projectData.findIndex(project => project.id === item.dataset.projectId);
+    openProjectDetails(projectIndex);
+  });
+});
 
-    e.stopPropagation();
+projectDetailsClose.addEventListener("click", closeProjectDetails);
+projectDetailsOverlay.addEventListener("click", event => {
+  if(event.target === projectDetailsOverlay) closeProjectDetails();
+});
+detailPrevious.addEventListener("click", () => openProjectDetails(activeProjectIndex - 1));
+detailNext.addEventListener("click", () => openProjectDetails(activeProjectIndex + 1));
 
-    focusedProjectImage.classList.remove(
-      "show"
-    );
+detailScreenshotGrid.addEventListener("click", event => {
+  const button = event.target.closest(".detail-screenshot");
+  if(!button) return;
+  const project = projectData[activeProjectIndex];
+  const shot = project.screenshots[Number(button.dataset.screenshotIndex)];
+  if(shot) showFocusedScreenshot(shot.src, shot.label);
+});
 
-    focusedImage.classList.remove(
-      "zoomed"
-    );
-
-    focusedImage.src = "";
-
-    projectGallery.classList.remove(
-      "show"
-    );
-
+focusedClose.addEventListener("click", event => {
+  event.stopPropagation();
+  focusedProjectImage.classList.remove("show");
+  focusedProjectImage.setAttribute("aria-hidden", "true");
+  focusedImage.classList.remove("zoomed");
+});
+focusedImage.addEventListener("click", event => {
+  event.stopPropagation();
+  focusedImage.classList.toggle("zoomed");
+});
+focusedProjectImage.addEventListener("click", event => {
+  if(event.target === focusedProjectImage){
+    focusedProjectImage.classList.remove("show");
+    focusedProjectImage.setAttribute("aria-hidden", "true");
+    focusedImage.classList.remove("zoomed");
   }
-);
+});
 
-
-/* =========================================================
-   FOCUSED BACKGROUND CLICK
-========================================================= */
-
-focusedProjectImage.addEventListener(
-  "click",
-  e => {
-
-    if(e.target === focusedProjectImage){
-
-      focusedProjectImage.classList.remove(
-        "show"
-      );
-
-      focusedImage.classList.remove(
-        "zoomed"
-      );
-
-    }
-
+projectGalleryClose.addEventListener("click", event => {
+  event.stopPropagation();
+  closeProjectDetails();
+  focusedProjectImage.classList.remove("show");
+  projectGallery.classList.remove("show");
+  projectGallery.setAttribute("aria-hidden", "true");
+});
+projectGallery.addEventListener("click", event => {
+  if(event.target === projectGallery){
+    closeProjectDetails();
+    projectGallery.classList.remove("show");
+    projectGallery.setAttribute("aria-hidden", "true");
   }
-);
+});
 
-
-/* =========================================================
-   GALLERY BACKGROUND CLICK
-========================================================= */
-
-projectGallery.addEventListener(
-  "click",
-  e => {
-
-    /*
-      Only close the main gallery when
-      clicking its empty background.
-
-      Clicking focused image/background
-      is handled separately.
-    */
-
-    if(
-      e.target === projectGallery
-    ){
-
-      focusedProjectImage.classList.remove(
-        "show"
-      );
-
-      focusedImage.classList.remove(
-        "zoomed"
-      );
-
-      focusedImage.src = "";
-
-      projectGallery.classList.remove(
-        "show"
-      );
-
-    }
-
+// Custom Escape handling: image viewer -> project details -> gallery -> card vault.
+document.addEventListener("keydown", event => {
+  if(event.key !== "Escape") return;
+  if(focusedProjectImage.classList.contains("show")){
+    focusedProjectImage.classList.remove("show");
+    focusedProjectImage.setAttribute("aria-hidden", "true");
+    focusedImage.classList.remove("zoomed");
+    return;
   }
-);
-
-
-/* =========================================================
-   ESC KEY
-========================================================= */
-
-document.addEventListener(
-  "keydown",
-  e => {
-
-    if(e.key !== "Escape"){
-      return;
-    }
-
-
-    /*
-      First ESC:
-      focused image -> six images
-    */
-
-    if(
-      focusedProjectImage.classList.contains(
-        "show"
-      )
-    ){
-
-      focusedProjectImage.classList.remove(
-        "show"
-      );
-
-      focusedImage.classList.remove(
-        "zoomed"
-      );
-
-      return;
-
-    }
-
-
-    /*
-      Second ESC:
-      six images -> project gallery closed
-    */
-
-    if(
-      projectGallery.classList.contains(
-        "show"
-      )
-    ){
-
-      projectGallery.classList.remove(
-        "show"
-      );
-
-      focusedImage.src = "";
-
-      return;
-
-    }
-
-
-    /*
-      Otherwise close card vault.
-    */
-
-    if(
-      overlay.classList.contains(
-        "show"
-      )
-    ){
-
-      closeVault();
-
-    }
-
+  if(projectDetailsOverlay.classList.contains("show")){
+    closeProjectDetails();
+    return;
   }
-);
+  if(projectGallery.classList.contains("show")){
+    projectGallery.classList.remove("show");
+    projectGallery.setAttribute("aria-hidden", "true");
+    return;
+  }
+  if(overlay.classList.contains("show")) closeVault();
+});
 
 </script>
 
